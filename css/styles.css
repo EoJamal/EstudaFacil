@@ -1,0 +1,1162 @@
+/* Reset global margin/padding e define fonte base */
+*{
+    margin: 0;
+    padding: 0;
+    font-family:  Tahoma, sans-serif;
+    font-weight: normal;
+}
+
+html{
+    height: 100vh;
+    min-height: 100vh;
+}
+
+/* Cor de fundo principal da página */
+body{
+    background-color: #3e5478;
+    overflow-x: hidden;
+}
+
+/* Estilo padrão para parágrafos */
+p{
+    color: white;
+    font-size: 20px;
+}
+
+/* Remove sublinhado de links */
+a{
+    text-decoration: none;
+}
+
+/* Estilo padrão para títulos h1 */
+h1{
+    font-size: 50px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Estilo padrão para botões genéricos */
+button{
+    width: 200px;
+    background-color: #2F3E5F;
+    color: white;
+    border: none;
+    border-radius: 100px !important;
+    padding: 10px 20px;
+    font-size: 20px !important;
+}
+
+/* Estilização de formulários: largura, layout flex e espaçamento */
+form {    
+    width: 75%;
+    align-items: center;
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+}
+
+/* Estilização do container principal (pai de toda a tela) */
+.containerPai {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #3e5478;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+/* Container principal interno com borda arredondada e sombra */
+.containerPrincipal {
+    display: flex;
+    width: 80% !important;
+    height: 80% !important;
+    background-color: #b8f0e9;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px #1C1C1C;
+}
+
+/* Painel esquerdo: estilo, cor de fundo e centralização */
+.painel-esquerdo {
+    width: 35%;
+    background-color: white;
+    color: #222a3a;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Imagem dentro do painel esquerdo: tamanho e espaçamento inferior */
+.painel-esquerdo img {
+    width: 200px;
+    padding-bottom: 50px; 
+}
+
+/* Título no painel esquerdo com cor e tamanho específicos */
+.painel-esquerdo h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: #2F3E5F;
+    text-align: center;
+}
+
+/* Parágrafos do painel esquerdo com espaçamento e cor */
+.painel-esquerdo p {
+    padding: 10px;
+    text-align: center;
+    color: #292626;
+}
+
+/* Painel direito: largura, padding e layout vertical */
+.painel-direito {
+    width: 65%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content:  center;
+    align-items: center;
+}
+
+/* Parágrafos do painel direito: margem e cor */
+.painel-direito p {
+    justify-content: left;
+    margin: 5px 0 20px;
+    color: #555;
+}
+
+/* Título grande no painel direito */
+.painel-direito h2 {
+    font-size: 70px;
+    font-weight: bold;
+    color: #2F3E5F;
+}
+
+/* Links no painel direito com espaçamento superior */
+.painel-direito a{
+    padding-top: 15px;
+}
+
+/* Grupo de formulário com posição relativa para ícones posicionados */
+.form-group {
+    width: 100%;
+    position: relative;
+}
+
+/* Posição do ícone dentro do input (absoluto) */
+.input-icone {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Estilo dos inputs dentro do form-group: padding e aparência */
+.form-group input {
+    width: 100%;
+    height: 50px;
+    padding: 10px 40px;
+    border: none;
+    outline: none;
+    border-radius: 100px;
+    font-size: 20px;
+    background-color: #add1d1;
+    
+}
+
+/* Tamanho e cor dos ícones dentro dos form-groups */
+.form-group i {
+    font-size: 20px;
+    color: #555;
+}
+
+/* Seção "Bem Vindo": fundo branco, layout centralizado e arredondado */
+.BemVindo {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 30px;
+}
+
+/* Título dentro da seção BemVindo com cor especificada */
+.BemVindo h1 {
+    color: #3e5478;
+    text-align: center;
+    
+}
+
+/* Texto de boas-vindas centralizado e com largura definida */
+#txtBemVindo {
+    width: 95%;
+    text-align: center;
+    font-size: 22px;
+    color: #3e5478;
+}
+
+/* utilitária .linha para layout com flex em linha */
+.linha{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+/* Título dentro de .linha com alinhamento central */
+.linha h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+}
+
+/* Barra lateral fixa (sideBar) com posicionamento fixo e z-index alto */
+.sideBar {
+    width: 150px;
+    height: 100vh;
+    background-color: #fff;
+    display: flex;
+    align-items:  center;
+    flex-direction: column;
+    padding-top: 20px;
+    position: fixed;   /* Alterado de sticky para fixed */
+    top: 0;
+    left: 0;
+    z-index: 99;
+}
+
+/* Logo/imagem da sidebar com largura definida e padding */
+.sideBar img {
+    width: 150px;
+    padding: 5px;
+    margin-bottom: 18px;
+}
+
+/* Container de itens da sidebar com alinhamento central */
+.itens {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+/* Links dentro de .itens centralizados */
+.itens a{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+/* Botão "voltar" com posicionamento fixo no canto superior direito */
+.voltar{
+    display: flex;
+    width: 65px;
+    height: 65px;
+    border-radius: 100px;   
+    background-color: #c9f6f1;
+}
+
+/* Ícone dentro do botão voltar com cor e tamanho especificados */
+.voltar i{
+    display: flex;
+    justify-content: center !important;
+    justify-self: center !important;
+    justify-items: center !important;
+    align-items: center;
+    color: black;
+    font-size: 30px;
+    font-style: none;
+}
+
+/* Lista de itens na sidebar com estilo em coluna */
+.itens ul {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilo de cada item da lista na sidebar */
+.itens li {
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    padding: 12px 0;
+    list-style: none;
+    font-size: 20px;
+    color: #222a3a;
+    cursor: pointer;
+}
+
+/* Efeito hover para itens da sidebar */
+.itens li:hover {
+    background: #d7f1fa;
+    border-radius: 100px;
+    transition: 0.3s;
+}
+
+/* Linha horizontal estilizada dentro da sidebar */
+.itens hr {
+    width: 75%;
+    border: 2px solid #041053;
+    margin: auto;
+    border-radius: 5px;
+}
+
+/* Área geral principal: largura, margem e padding para layout */
+.telaGeral{
+    width: 100% !important;
+    margin-left: 155px !important;
+    display: flex;
+    justify-content: end;
+    flex-direction: column !important;
+    padding: 20px 32px 32px 32px;
+    box-sizing: border-box;
+    
+}
+
+/* Caixa para criação de pergunta: largura e espaçamento interno */
+.fazerPergunta{
+    width: 100%;
+    height: 30%;
+    box-sizing: content-box;
+    padding-top: 30px;
+}
+
+/* Título da seção de perguntar com cor branca */
+.fazerPergunta h1{
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Textarea para digitar pergunta: aparência, padding e quebra de linhas */
+.fazerPergunta textarea{
+    width: 85%;
+    height: 120px;
+    background-color: #add1d1;
+    color: black;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    padding: 20px;
+    overflow-y: auto;
+    word-wrap: break-word;
+    resize: none;
+}
+
+/* Select e botões na seção de perguntar e botões de visualizar: tamanho e estilo */
+.fazerPergunta select, .fazerPergunta button, .divPergunta-Tutor button  {
+    height: 50px;
+    background-color: #c9f6f1;
+    color: black;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Container de perguntas disponíveis: largura e comportamento de altura */
+.perguntasDisponiveis{
+    width: 100%;
+    padding: 30px;
+    height: auto; 
+    box-sizing: content-box;
+}
+
+/* Título das perguntas disponíveis com cor branca */
+.perguntasDisponiveis h1{
+    color: white;
+}
+
+/* Estilo de hr dentro da lista de perguntas */
+.perguntasDisponiveis hr{
+    width: 100%;
+    border: 2px solid white;
+    margin: auto;
+    border-radius: 5px;
+    align-items: start;
+}
+
+/* Ajustes internos da tela principal */
+.telaPrincipal{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+/* Container que agrupa todas as perguntas com padding e layout em coluna */
+.todasPerguntas {
+    padding: 10px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cada bloco de pergunta com layout em linha e espaçamento entre elementos */
+.divPergunta-Tutor{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+}
+
+/* Conteúdo agrupado em linha (utilitário) */
+.conteudoDiv{
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Conteúdo principal dentro de cada pergunta em coluna */
+.conteudo{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Linha de conteúdo para compor elementos horizontalmente */
+.conteudoLinha{
+    display: flex;
+    flex-direction: row;
+}
+
+/* Área que contém nome/descrição com quebra de palavras e limite de largura */
+.nome-descricao {
+    display: flex;
+    width: 100%;
+    max-width: 400px;
+    word-break: break-all;
+    align-items: center;
+    color: #fff;
+    font-size: 20px;
+}
+
+/* Informações adicionais da pergunta (respostas, matéria) com espaçamento */
+.infoConteudo {
+    display: flex;
+    align-content: space-between;
+    gap: 40px;
+    font-size: 0.95rem;
+    color: #eaf6fa;
+    margin-top: 4px;
+    
+}
+
+/* Painel de filtro lateral: largura, padding e posicionamento sticky */
+.filtro {
+    width: 100%;
+    height: 65px;
+    display: flex;
+    margin-bottom: 25px;
+    justify-content: right !important;
+}
+
+.filtro a{
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center !important;
+}
+
+/* Estilização da área de detalhe da pergunta (quando abrir uma pergunta) */
+.pergunta-detalhe {
+    background: transparent;
+    padding: 0 30px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Container que envolve a pergunta feita com borda arredondada e padding */
+.containerPerguntaFeita {
+    border: 2px solid #fff;
+    border-radius: 50px;
+    padding: 22px;
+    margin-bottom: 30px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Título h2 dentro da tela principal com cor branca */
+.telaPrincipal h2{
+    color: white;
+}
+
+/* Regra hr dentro da tela principal */
+.telaPrincipal hr{
+    border: 2px solid white;
+    width: 100%;
+}
+
+/* Título dentro do containerPerguntaFeita com tamanho e cor */
+.containerPerguntaFeita h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 8px;
+    color: #fff;
+}
+
+/* Formulário de resposta: layout em linha e espaçamento */
+.resposta-form {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 16px;
+    margin-top: 8px;
+}
+
+/* Input de texto da resposta com aparência clara e borda arredondada */
+.resposta-form input[type="text"] {
+    flex: 1;
+    background: #c9f6f1;
+    border: none;
+    width: 100%;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 1.1rem;
+    color: #222a3a;
+    outline: none;
+}
+
+/* Botão de enviar resposta com cor contrastante */
+.resposta-form button {
+    background: #c9f6f1;
+    color: black;
+}
+
+/* Estilo base para blocos de resposta */
+.resposta {
+    color: #fff;
+    margin-bottom: 18px;
+    width: 100%;
+}
+
+/* Informação da pergunta: fonte e alinhamento */
+.infoPergunta {
+    font-size: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.infoPergunta a{
+    color: white;
+}
+
+/* Ícone do autor da resposta com tamanho específico */
+.resposta-autor i {
+    font-size: 1.2rem;
+}
+
+/* Texto da resposta com alinhamento justificado */
+.resposta-texto p {
+    color: #fff;
+    text-align: justify;
+}
+
+/* Estilos para spans dentro de conteúdo e links com ícone */
+.conteudo span,  .infoConteudo span, .conteudoLinha a  {
+    font-size: 15px;
+    color: #fff;
+
+}
+
+/* Parágrafo dentro de nome-descrição com tamanho maior */
+.nome-descricao p{
+    font-size: 25px;
+    color: #fff;
+}
+
+/* Ícone grande exibido nas perguntas (quando usado) */
+.divPergunta-Tutor i{
+    font-size: 100px;
+    color: #fff;
+    margin-right: 10px;
+}
+
+/* Barra superior de Direct Messages (DM) com background escuro */
+.navSup{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #222a3a;
+    width: 100%;
+    height: 10%;
+    margin-left: 10px;
+}
+
+/* Informações de DM com tamanho grande e centralização */
+.infoDM{
+    font-size: 40px;
+    margin-bottom: 4px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Espaçamento para ícones e parágrafos dentro de infoDM */
+.infoDM i, .infoDM p{
+    margin: 5px     !important;
+    padding: 5px;
+}
+
+/* Estilo do ícone do botão voltar no contexto DM */
+.btnVoltar i{
+    color: #c9f6f1;
+    font-size: 50px;
+}
+
+/* Área de perfil: largura total e layout em coluna */
+.infoPerfil{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Container do perfil com layout em linha e espaçamento entre elementos */
+.perfil{
+    display: flex;
+    flex-direction: row;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Ícone/avatar grande no perfil */
+.perfil i{
+    font-size: 170px;
+    padding: 5px;
+}
+
+/* Parágrafos no perfil com margem esquerda */
+.perfil p{
+    margin-left: 15px;
+}
+
+/* Botões no perfil com estilo preparado para destaque */
+.perfil button{
+    width: 200px;
+    height: 50px;
+    color: black;
+    background-color: #c9f6f1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Colunas em perfil para organização vertical */
+.coluna{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Parágrafos grandes em colunas */
+.coluna p{
+    font-size: 50px;
+}
+
+/* Reuso de .linha como layout em linha (nota: já definido acima) */
+.linha{
+    display: flex;
+    flex-direction: row;
+}
+
+/* Informação do tutor com padding e alinhamento central */
+.infoTutor p{
+    font-size: 15px !important;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+/* Bloco de dados pessoais com fundo claro e borda arredondada */
+.dadosPessoais{
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+    background-color: #c9f6f1;
+    padding: 20px;
+}
+
+/* Texto dentro de dados pessoais com cor escura */
+.dadosPessoais p{
+    color: black;
+}
+
+/* Título dentro dos dados pessoais com cor definida */
+.dadosPessoais h2{
+    color: #222a3a ;
+}
+
+/* Contêiner para informações de tutor com layout em linha */
+.tutor{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+/* Labels padrão com cor branca e tamanho definido */
+label{
+    color: white;
+    font-size: 20px;
+}
+
+.editarPerfil{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Botões na tela de editar perfil com estilo consistente */
+.editarPerfil button{
+    width: 200px;
+    height: 50px;
+    background-color: #c9f6f1;
+    color: black;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Títulos na tela de editar perfil com cor branca */
+.editarPerfil h3{
+    color: white;
+}
+
+/* Botão padrão para cards com estilo claro */
+.btnCard{
+    width: 200px;
+    background-color: #c9f6f1;
+    color: black;
+    border: none;
+    border-radius: 100px !important;
+    padding: 10px 20px;
+}
+
+/* Corpo de card com cor de fundo específica */
+.card-body{
+    background-color: #3e5478;
+}
+
+/* Itens de lista dentro de card com fundo escuro e texto branco */
+.card li{
+    background-color: #3e5478;
+    color: white;
+}
+
+/* Container de informações administrativas com layout flex-wrap */
+.infoAdm{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    height: auto;
+}
+
+/* Cartões de administração com padding, borda arredondada e cor de fundo */
+.cardAdm{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 30%;
+    border-radius: 30px;
+    background-color: #c9f6f1;
+    padding: 20px;
+}
+
+/* Texto dentro dos cards administrativos com cor escura */
+.cardAdm p{
+    color: black;
+}
+
+/* Botões grandes dentro dos cards administrativos */
+.cardAdm button{
+    height: 80px;
+}
+
+/* Links dentro dos cards administrativos com cor branca */
+.cardAdm a{
+    color: white;
+}
+
+/* Ícones dentro de conteúdo com tamanho definido e cor branca */
+.conteudo a i, .conteudoLinha a i {
+    font-size: 30px;
+    color: white;   
+}
+
+/* --------------------- Responsividade ------------------------- */
+
+
+/* ------------------------------------------------------------------
+   Responsividade e botão de toggle para a sidebar / navbar
+   ------------------------------------------------------------------ */
+
+   /* ------ Responsividade Global ------ */
+
+/* Breakpoint para tablets e dispositivos médios */
+@media (max-width: 991.98px) {
+    /* Ajustes gerais de layout */
+
+
+    .containerPrincipal {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    /* .sideBar{
+        width: 26%;
+    } */
+
+
+    .painel-esquerdo, .painel-direito {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        display: flex;
+        align-self: center;
+    }
+
+    .painel-esquerdo{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .painel-esquerdo img {
+        width: 250px;
+    }
+
+    /* Ajuste de textos */
+    h1 { font-size: 40px !important; }
+    h2 { font-size: 30px!important; }
+    p { font-size: 20px!important; }
+    /* li{ font-size: 25px !important; } */
+
+    .telaPrincipal{
+        max-width: 100%;
+        align-items: center;
+    }
+
+    button{
+        width: 100%;
+        max-width: 300px;
+        font-size: 18px !important;
+    }
+
+    .telaGeral{
+        width: 85%;
+        margin-left: 15%;
+        display: flex;
+        justify-content: end;
+        flex-direction: row;
+        padding: 48px 32px 32px 5px;
+        box-sizing: border-box;
+    }
+
+    /* Ajustes de formulários */
+    form {
+        width: 100%;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+
+    /* Ajustes tela material */
+    .telaMaterial {
+        flex-direction: column;
+    }
+
+    .materialPdf {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    /* Ajustes tela fórum */
+    .telaPrincipal {
+        width: 100%;
+        padding: 16px;
+    }
+
+    .perguntasDisponiveis {
+        padding-top:60px;
+    }
+
+    .linha {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+
+    /* Ajustes cards e listagens */
+    .infoAdm {
+        justify-content: center;
+    }
+
+    .cardAdm {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .divPergunta-Tutor {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .perfil{
+        display: flex;
+        flex-direction: column ;
+    }
+}
+
+@media (max-width: 650px) {
+    /* Ajustes gerais */
+
+    /* Redução de textos */
+    h1 { font-size: 30px !important; }
+    h2 { font-size: 25px!important; }
+    p { font-size: 15px!important; }
+    /* li{ font-size: 20px !important; } */
+
+    .painel-esquerdo img {
+        width: 200px;
+    }
+
+    .sideBar{
+        display: flex;
+        align-items: center;
+    }
+
+    .sideBar img{
+        width: 100px;
+    }
+
+    .telaGeral{
+        display: flex;
+        justify-content: end;
+        flex-direction: row;
+        padding: 48px 10px 32px 0;
+        box-sizing: border-box;
+    }
+
+    .editarPerfil{
+        width: 75%;
+    }
+
+    p, h1, h2, span{
+        word-break: break-all !important;
+    }
+
+    /* Ajustes de botões */
+    button {
+        width: 100%;
+        max-width: 250px;
+        font-size: 16px !important;
+    }
+
+    /* Ajustes específicos tela perfil */
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .perfil i {
+        font-size: 100px;
+    }
+
+    /* Ajustes área administrativa */
+    .cardAdm button {
+        height: 60px;
+    }
+
+    /* Ajustes tabelas responsivas */
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    td, th {
+        min-width: 120px;
+        white-space: nowrap;
+    }
+
+    /* Ajustes inputs e selects */
+    input, select, textarea {
+        font-size: 16px !important;
+    }
+
+    .form-group input {
+        height: 45px;
+        padding: 8px 35px;
+    }
+
+    .voltar{
+        width: 60px;
+        height: 60px ;
+    }
+
+    /* Ajustes visualização de materiais */
+    .materialPdf iframe {
+        height: 400px;
+    }
+}
+
+/* Ajustes específicos para telas muito pequenas */
+@media (max-width: 500px) {
+    .containerPai {
+        max-width: 500px;
+    }
+
+    h1 { font-size: 20px !important; }
+    h2 { font-size: 15px!important; }
+    p { font-size: 15px!important; }
+    /* li { font-size: 12px!important; } */
+    span { font-size: 12px !important; }
+    
+    .form-group input {
+        font-size: 12px !important;
+    }
+
+    .painel-esquerdo img {
+        width: 150px;
+    }
+
+
+    .telaGeral{
+        width: 65% !important;
+        display: flex; 
+        justify-content: center;
+        flex-direction: column !important;
+        padding: 0 8px 16px 0;
+        box-sizing: border-box;
+    }
+
+    .telaPrincipal{
+        width: 90%;
+    }
+
+    .voltar{
+        width: 50px;
+        height: 50px ;
+    }
+
+    .filtro{
+        display: flex;
+        align-items: center;
+    }
+
+    .filtro a{
+        width: 50px;
+        height: 50px;
+    }
+    
+    .perguntasDisponiveis{
+        padding-top: 40px;
+    }
+}
+
+/* Ajustes específicos para telas muito pequenas */
+@media (max-width: 420px) {
+    .containerPai {
+        max-width: 420px;
+    }
+
+    .painel-esquerdo img {
+        width: 100px;
+    }
+
+    h1 { font-size: 20px !important; }
+    h2 { font-size: 15px!important; }
+    p { font-size: 12px!important; }
+    li { font-size: 15px!important; }
+    span { font-size: 9px !important; }
+    
+    .form-group input {
+        font-size: 12px !important;
+    }
+
+    .divPergunta-Tutor{
+        width: 100%;
+        margin: 15px 0 15px 0;
+    }
+
+    .resposta-form input{
+        width: 100%;
+    }
+
+    .classeMedia420{
+        width: 100% !important;
+    }
+
+    .card button{
+        width: 100%;
+    }
+    
+    .filtro a{
+        width: 50px;
+        height: 50px;
+    }
+
+    .sideBar{
+        width: 100px !important;
+        height: 100%;
+    }
+
+    .telaPrincipal{
+        padding: 16px 0 16px 0x;
+    }
+
+    .voltar{
+        width: 40px;
+        height: 40px;
+    }
+
+    .visualizar-btn{
+        width: 100% !important;
+    }
+
+    .telaGeral{
+        display: flex;
+        margin-left: 110px !important;
+        justify-content: right;
+        flex-direction: row;
+        padding: 0 8px 16px 0;
+        box-sizing: border-box;
+    }
+
+    .filtro{
+        display: flex;
+        align-items: center;
+    }
+    
+    .perguntasDisponiveis{
+        padding-top: 10px;
+    }
+
+}
